@@ -1,0 +1,13 @@
+seed = 7
+n_karten = 52
+
+[teil1_gsr]
+n_decks = 100_000
+a_max = 10
+a_exact = 12
+
+[teil2_vergleich]
+n_pool = 200_000
+card = 25
+reps = 300
+n_s = [200, 500, 1000, 2000, 5000, 10_000, 20_000, 50_000]
